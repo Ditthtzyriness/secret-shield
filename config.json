@@ -1,0 +1,44 @@
+{
+  "tool": "secret-shield",
+  "version": "2.0.0",
+  "entropy_threshold": 4.2,
+  "min_token_length": 20,
+  "max_file_bytes": 1048576,
+  "baseline_file": "secret-shield.baseline.json",
+  "ignore_dirs": [
+    ".git",
+    "node_modules",
+    "vendor",
+    "__pycache__",
+    ".venv",
+    "venv",
+    "dist",
+    "build"
+  ],
+  "ignore_files": [
+    "secret-shield.baseline.json",
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    "yarn.lock",
+    "composer.lock"
+  ],
+  "ignore_extensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".webp",
+    ".ico",
+    ".sqlite",
+    ".db",
+    ".pdf",
+    ".zip",
+    ".tar",
+    ".gz",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".mp3",
+    ".mp4"
+  ]
+}
